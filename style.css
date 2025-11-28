@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #dff1e6;
+  margin: 0;
+  padding: 40px 0;
+}
+.toast {
+  position: fixed;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #113c36;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  transition: 0.4s ease;
+  opacity: 0;
+}
+
+.toast.show {
+  top: 20px;
+  opacity: 1;
+}
+
+.container {
+  max-width: 600px;
+  background: white;
+  color: black;
+  margin: auto;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  color: #2c3e50;
+}
+
+.form-group {
+  margin-bottom: 10px;
+  margin: 10px;
+
+}
+
+label {
+  display: flex;
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  font-family:Arial ;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #d1d1d1;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+textarea {
+  height: 100px;
+  resize: none;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 30px;
+  margin-top: 8px;
+  color: #0a7453;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #0a7453;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #66062b;
+}
